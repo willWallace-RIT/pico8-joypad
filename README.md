@@ -32,5 +32,5 @@ python3 picokb.py [optional_cart.p8]
 * **`F11`:** Toggle fullscreen with a centered `1:1` PICO-8 area and black side bars.
 
 ## Customizing the Font
-
+WARNING:THERE ARE Screen refresh hijinks rn
 * Place `PICO-8.ttf` in the PICO-8 folder and set `KB_CUSTOM_FONT_FILE = "PICO-8.ttf"` and `KB_FONT_FAMILY = "PICO-8"` at the top of `picokb.py` (using `fc-list | grep -i "pico"` if you need to verify the registered family name on your system).
