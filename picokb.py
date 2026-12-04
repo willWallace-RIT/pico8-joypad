@@ -9,16 +9,16 @@ import tkinter as tk
 import tkinter.font as tkfont
 
 # Usage: python3 picokb.py [optional_cart.p8]
-PICO8_BIN = "/home/deck/Downloads/pico-8/pico8"
+PICO8_BIN = "./pico8"
 JS_DEV = "/dev/input/js0"
 
 # --- Custom Virtual Keyboard Font Settings ---
 # Set KB_CUSTOM_FONT_FILE to a .ttf/.otf path if you want to register a local font file on Linux,
 # or set KB_FONT_FAMILY to any installed font name (e.g., "Press Start 2P", "Courier", "Monospace").
-KB_CUSTOM_FONT_FILE = None  # Example: "/home/deck/fonts/pico8_retro.ttf"
-KB_FONT_FAMILY = "Courier"
+KB_CUSTOM_FONT_FILE = "./PICO-8.TTF"  # Example: "/home/deck/fonts/pico8_retro.ttf"
+KB_FONT_FAMILY = "PICO-8"
 KB_FONT_SIZE = 10
-KB_FONT_WEIGHT = "bold"
+KB_FONT_WEIGHT = "normal"
 
 KB_H = 210
 STATUS_H = 26
